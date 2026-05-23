@@ -1,0 +1,95 @@
+{
+  "name": "AFK Bot",
+  "bot-account": {
+    "username": "Wendy",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "KNIGHTSMP-r3vG.aternos.me",
+    "port": 30955,
+    "version": "1.20.1",
+    "try-creative": false
+  },
+  "position": {
+    "enabled": true,
+    "x": 0,
+    "y": 100,
+    "z": 0
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "LOLPOPMO2022"
+    },
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false
+    },
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 60,
+      "messages": [
+        "omg this server is so cute uwu",
+        "anyone wanna be my minecraft bf? :3",
+        "girls run this server fr fr",
+        "slay bestie!!",
+        "i just did my nails and im still better at pvp than u lol",
+        "not me farming diamonds in my aesthetic base hehe",
+        "vibes only on this server <3",
+        "yall ever just build a cottagecore house and forget to eat irl",
+        "periodt. no boys allowed in my base",
+        "this view is giving main character energy ngl",
+        "psst... Probande is mine ok? just so we're clear hehe <3"
+      ]
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 2000,
+    "max-reconnect-delay": 120000
+  },
+  "movement": {
+    "enabled": true,
+    "circle-walk": {
+      "enabled": true,
+      "radius": 4,
+      "speed": 3000
+    },
+    "look-around": {
+      "enabled": true,
+      "interval": 5000
+    },
+    "random-jump": {
+      "enabled": true,
+      "interval": 10000
+    }
+  },
+  "modules": {
+    "avoidMobs": true,
+    "combat": true,
+    "beds": false,
+    "chat": true,
+    "console-commands": true
+  },
+  "combat": {
+    "attack-mobs": true,
+    "auto-eat": true
+  },
+  "beds": {
+    "pick-up-day": false,
+    "place-night": false
+  },
+  "discord": {
+    "enabled": false,
+    "webhookUrl": "",
+    "events": {
+      "connect": true,
+      "disconnect": true,
+      "chat": false
+    }
+  },
+  "chat": {
+    "respond": true
+  }
+}
